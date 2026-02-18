@@ -1,0 +1,33 @@
+﻿
+> task-events@0.1.0 test
+> jest --watchAll --watchAll=false
+
+node.exe : PASS src/Events.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Events.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  События
+    createButton()
+      √ Создана кнопка в body с текстом "Удали меня" (10 ms)
+      √ Кнопка удаляется по клику (8 ms)
+    createArrList
+      √ Создан список в body из элементов массива (3 ms)
+      √ По наведению на элементы списка создаётся атрибут title (4 ms)
+    createLink
+      √ Создана ссылка "tensor" в body (3 ms)
+      √ При первом клике в конец ссылки дописывается её href и блокируется действие по умолчанию (10 ms)
+      √ При втором клике происходит действие по умолчанию (4 ms)
+    createList
+      √ Создан список и кнопка (2 ms)
+      √ При клике по элементу списка в конец текста добавляется восклицательный знак (2 ms)
+      √ При клике на кнопку добавляется новый элемент списка (1 ms)
+      √ При клике по новому элементу списка в конец текста добавляется восклицательный знак (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       11 passed, 11 total
+Snapshots:   10 passed, 10 total
+Time:        2.267 s
+Ran all test suites.
